@@ -1,0 +1,6 @@
+{
+    "/" : "./pages/hello.html",
+    "/error": "./pages/error.html",
+    "/notfound": "./pages/notfound.html",
+    "/oi": "./pages/oi.html"
+}
